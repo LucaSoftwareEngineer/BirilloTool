@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="BirilloTool/BirilloTool.csproj" />
+  <Project Path="BirilloToolApi/BirilloToolApi.csproj" />
+  <Project Path="BirilloToolShared/BirilloToolShared.csproj" />
 </Solution>
